@@ -1,0 +1,80 @@
+src/
+│
+├── app/
+│   ├── providers/
+│   ├── router/
+│   └── index.tsx
+│
+├── features/
+│   ├── nombreModulo/
+│   │   ├── components/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   └── types.ts
+│   └── ...
+│
+├── pages/
+│   ├── home/
+│   ├── login/
+│   ├── dashboard/
+│   └── ...
+│
+├── components/
+│   ├── ui/
+│   ├── layout/
+│   └── shared/
+│
+├── hooks/
+├── services/
+│   ├── supabase/
+│   └── ...
+│
+├── libs/
+│   ├── pwa/
+│   │   ├── sw.ts
+│   │   ├── manifest.ts
+│   │   ├── registerSW.ts
+│   │   ├── pwa-install.ts
+│   │   └── offline-events.ts
+│   ├── utils.ts
+│   ├── validators.ts
+│   └── constants.ts
+│
+├── store/
+├── assets/
+├── styles/
+└── index.html
+
+Quiero que todas tus respuestas usen estas reglas:
+
+1. Optimiza para que la app pese menos de 300–500kb de JS:
+   - aplica code splitting con React.lazy y Suspense
+   - usa tree-shaking correcto
+   - no incluir librerías pesadas
+   - imágenes en WebP o AVIF
+   - UI con tailwind o shadcn, sin MUI ni AntDesign
+
+2. Implementa:
+   - React.memo para componentes costosos o listas
+   - useCallback para funciones pasadas como props
+   - useMemo para cálculos o filtrados
+   - Zustand o Jotai como estado global (elige según convenga)
+   - lógica de Supabase y Clerk modular en /services/ y /app/providers/
+
+3. La carpeta libs/pwa debe contener:
+   - service worker con caching inteligente
+   - manifest optimizado
+   - eventos online/offline
+   - lógica de instalación PWA
+
+4. La app debe funcionar igual para:
+   - Web normal
+   - PWA
+   - App móvil con Capacitor (sin modificar el core)
+   - App de escritorio con Tauri o Electron
+
+5. Cada archivo debe ser entregado en formato listo para copiar y pegar.
+
+6. Siempre prioriza rendimiento, poco peso, y compatibilidad móvil.
+
+Genera código, configuraciones, componentes o árboles de archivos siguiendo este estándar.
